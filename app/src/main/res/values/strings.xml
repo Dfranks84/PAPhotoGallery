@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Dennis Franks Jr. - Photo Gallery</string>
+    <string name="splash_title">My Photo Gallery</string>
+    <string name="student_name">Dennis Franks Jr.</string>
+    <string name="back">Back to Gallery</string>
+    <string name="great_wall">Great Wall of China</string>
+    <string name="petra">Petra</string>
+    <string name="christ_redeemer">Christ the Redeemer</string>
+    <string name="machu_picchu">Machu Picchu</string>
+    <string name="chichen_itza">Chichen Itza</string>
+    <string name="colosseum">Colosseum</string>
+</resources>
